@@ -4,7 +4,9 @@
 
 **星星邮差 · A letter from the 22nd century**
 
-<img src="winter.webp" alt="A gold particle tree slowly turns in the snow above a distant city" width="760">
+**[点亮圣诞树 · Play the story](https://winter-star-post.evelovesleep.chatgpt.site/)**　 ·　[下载模板 · Download ZIP](https://github.com/evelovesleep-bit/a-little-winter-magic/archive/refs/heads/main.zip)
+
+<a href="https://winter-star-post.evelovesleep.chatgpt.site/"><img src="winter.webp" alt="A gold particle tree slowly turns in the snow above a distant city" width="760"></a>
 
 *点亮树顶的星星，看看谁比你先许了愿。*
 
