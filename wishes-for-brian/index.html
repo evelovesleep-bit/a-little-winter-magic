@@ -4,6 +4,17 @@
 <meta name="robots" content="noindex,nofollow,nosnippet"><meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#080e20">
 <title>Wishes for Brian</title>
+<script>
+(() => {
+  try {
+    const url = new URL(location.href);
+    if (url.searchParams.has('utm_source')) {
+      url.searchParams.delete('utm_source');
+      history.replaceState(history.state, '', url.href);
+    }
+  } catch {}
+})();
+</script>
 <meta property="og:title" content="Wishes for Brian">
 <meta property="og:type" content="website">
 <meta name="twitter:title" content="Wishes for Brian">
